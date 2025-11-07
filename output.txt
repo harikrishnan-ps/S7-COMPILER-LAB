@@ -1,0 +1,4 @@
+Line no. 	 Token no. 		 Token 		 Lexeme
+
+      1		       0		 Identifier	   Hello
+      1		       1		 Identifier	   World
